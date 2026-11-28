@@ -1,0 +1,7 @@
+# Secrets: never commit
+credentials*.json
+client_secret*.json
+*token*.json
+*.token
+.env
+.claude/settings.local.json
