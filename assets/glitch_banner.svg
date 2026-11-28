@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260" role="img" aria-labelledby="t d">
+<title id="t">Shlok Singh</title>
+<desc id="d">Terminal-style banner for Shlok Singh: AI/ML engineer in training, builds deployable systems, Raspberry Pi 5 home lab.</desc>
+<style>
+text{font-family:ui-monospace,"Cascadia Mono",Consolas,"Courier New",monospace}
+.bar{font-size:13px;fill:#8b949e}
+.pr{font-size:18px;fill:#3fb950}
+.dim{fill:#8b949e}
+.name{font-size:58px;font-weight:700}
+.main{fill:#e6edf3}
+.cy{fill:#00f0ff;opacity:.75;transform:translate(-2px,0)}
+.mg{fill:#ff2bd6;opacity:.75;transform:translate(2px,0)}
+.ln{font-size:20px;fill:#e6edf3}
+.cur{fill:#3fb950}
+.cy,.mg,.main,.s1,.s2{transform-box:fill-box}
+.cy{animation:gc 4s steps(1) infinite}
+.mg{animation:gm 4s steps(1) infinite}
+.main{animation:gn 4s steps(1) infinite}
+.s1{animation:sa 4s steps(1) infinite}
+.s2{animation:sb 4s steps(1) infinite}
+.band{animation:scan 6s linear infinite}
+.cur{animation:blink 1s steps(1) infinite}
+@keyframes gc{0%,84%,96%{transform:translate(-2px,0);opacity:.75}86%{transform:translate(-7px,2px);opacity:.9}89%{transform:translate(4px,-2px)}92%{transform:translate(-5px,1px);opacity:.5}}
+@keyframes gm{0%,84%,96%{transform:translate(2px,0);opacity:.75}86%{transform:translate(7px,-2px);opacity:.9}89%{transform:translate(-4px,2px)}92%{transform:translate(5px,-1px);opacity:.5}}
+@keyframes gn{0%,84%,96%{transform:none}87%{transform:skewX(-8deg)}90%{transform:translate(2px,0)}93%{transform:skewX(5deg)}}
+@keyframes sa{0%,85%,95%{transform:none;opacity:0}86%{transform:translate(18px,0);opacity:1}90%{transform:translate(-12px,0);opacity:1}}
+@keyframes sb{0%,87%,97%{transform:none;opacity:0}88%{transform:translate(-22px,0);opacity:1}93%{transform:translate(10px,0);opacity:1}}
+@keyframes scan{from{transform:translateY(-60px)}to{transform:translateY(280px)}}
+@keyframes blink{0%{opacity:1}50%{opacity:0}}
+.p1{opacity:1}.p2,.p3{opacity:0}
+.p1,.p2,.p3{animation:show 12s steps(1) infinite}
+.p2{animation-delay:-8s}.p3{animation-delay:-4s}
+@keyframes show{0%{opacity:1}33%{opacity:0}}
+.k1{transform:translateX(312px);animation:k1 12s infinite}
+.k2{animation:k2 12s infinite -8s}
+.k3{animation:k3 12s infinite -4s}
+@keyframes k1{0%{transform:translateX(0);animation-timing-function:steps(26,end)}12%{transform:translateX(312px)}25%{transform:translateX(312px);animation-timing-function:steps(26,end)}31%,100%{transform:translateX(0)}}
+@keyframes k2{0%{transform:translateX(0);animation-timing-function:steps(25,end)}12%{transform:translateX(300px)}25%{transform:translateX(300px);animation-timing-function:steps(25,end)}31%,100%{transform:translateX(0)}}
+@keyframes k3{0%{transform:translateX(0);animation-timing-function:steps(23,end)}12%{transform:translateX(276px)}25%{transform:translateX(276px);animation-timing-function:steps(23,end)}31%,100%{transform:translateX(0)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<pattern id="sl" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="2" fill="#000" opacity=".28"/></pattern>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b0f14"/><stop offset="1" stop-color="#05070a"/></linearGradient>
+<linearGradient id="bd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00f0ff" stop-opacity="0"/><stop offset=".5" stop-color="#00f0ff" stop-opacity=".09"/><stop offset="1" stop-color="#00f0ff" stop-opacity="0"/></linearGradient>
+<clipPath id="c1"><rect x="0" y="104" width="900" height="14"/></clipPath>
+<clipPath id="c2"><rect x="0" y="132" width="900" height="10"/></clipPath>
+</defs>
+<rect width="900" height="260" rx="10" fill="url(#bg)"/>
+<rect width="900" height="34" rx="10" fill="#161b22"/>
+<rect y="24" width="900" height="10" fill="#161b22"/>
+<circle cx="22" cy="17" r="6" fill="#ff5f56"/><circle cx="42" cy="17" r="6" fill="#ffbd2e"/><circle cx="62" cy="17" r="6" fill="#27c93f"/>
+<text class="bar" x="450" y="22" text-anchor="middle">shlok@pi5: ~/profile</text>
+<text class="pr" x="40" y="76">$ <tspan class="dim">whoami</tspan></text>
+<g class="name">
+<text class="cy" x="40" y="148">Shlok Singh</text>
+<text class="mg" x="40" y="148">Shlok Singh</text>
+<text class="main" x="40" y="148">Shlok Singh</text>
+<g clip-path="url(#c1)"><text class="main s1" x="40" y="148">Shlok Singh</text></g>
+<g clip-path="url(#c2)"><text class="cy s2" x="40" y="148">Shlok Singh</text></g>
+</g>
+<text class="pr" x="40" y="206">&gt;</text>
+<g class="p1"><text class="ln" x="70" y="206" textLength="312" lengthAdjust="spacingAndGlyphs">AI/ML engineer in training</text>
+<g class="k1"><rect x="70" y="186" width="360" height="28" fill="#06080b"/><rect class="cur" x="71" y="189" width="11" height="21"/></g></g>
+<g class="p2"><text class="ln" x="70" y="206" textLength="300" lengthAdjust="spacingAndGlyphs">builds deployable systems</text>
+<g class="k2"><rect x="70" y="186" width="360" height="28" fill="#06080b"/><rect class="cur" x="71" y="189" width="11" height="21"/></g></g>
+<g class="p3"><text class="ln" x="70" y="206" textLength="276" lengthAdjust="spacingAndGlyphs">Raspberry Pi 5 home lab</text>
+<g class="k3"><rect x="70" y="186" width="360" height="28" fill="#06080b"/><rect class="cur" x="71" y="189" width="11" height="21"/></g></g>
+<rect class="band" width="900" height="60" fill="url(#bd)"/>
+<rect width="900" height="260" rx="10" fill="url(#sl)"/>
+</svg>
